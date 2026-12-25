@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "harness": "opencode",
+      "agent": "w-deepseek-free",
+      "max_slots": 1
+    },
+    {
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "harness": "opencode",
+      "agent": "w-deepseek",
+      "max_slots": 3
+    }
+  ]
+}
