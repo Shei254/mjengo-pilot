@@ -4,16 +4,22 @@ A small Python library of text helpers, and the repository where [mjengo](https:
 issues here are built by the factory. Python 3.10 or newer.
 
 ```python
+from textkit.counting import most_used
+from textkit.excerpts import excerpt
 from textkit.reading import minutes
 from textkit.settings import load
 from textkit.slugs import slug
 from textkit.templates import fill
+from textkit.words import words
 
 slug("Hello, World!")   # "hello-world"
 slug("A Day at the Museum", max_length=10)   # "a-day-at"
 minutes("Hello, World!")   # 1
 load("settings.yaml")   # {"name": "textkit"} for a file holding "name: textkit"
 fill("Hello $name", {"name": "Ada"})   # "Hello Ada"
+words("Hello, World!")   # ["hello", "world"]
+most_used("b a a")   # ["a", "b"]
+excerpt("Hello, big World!", max_words=2)   # "Hello, big…"
 ```
 
 ## Develop it
