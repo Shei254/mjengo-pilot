@@ -1,6 +1,6 @@
 {
   "merge": {
-    "auto": true
+    "auto": false
   },
   "code_host": {
     "type": "github"
