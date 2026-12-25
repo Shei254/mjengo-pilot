@@ -4,3 +4,6 @@
 - textkit.slugs.slug: an optional max_length
 - textkit.settings.load: settings from a YAML file
 - textkit.templates.fill: fill values into a text template
+- textkit.words.words: the words of a text, without the punctuation around them
+- textkit.counting.most_used: the words a text uses most
+- textkit.excerpts.excerpt: how a text starts
