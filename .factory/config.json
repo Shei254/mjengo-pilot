@@ -1,0 +1,38 @@
+{
+  "merge": {
+    "auto": true
+  },
+  "code_host": {
+    "type": "github"
+  },
+  "checks": {
+    "round": {
+      "targets": [
+        {
+          "name": "python tests",
+          "match": [
+            "*.py"
+          ],
+          "command": "python3 -m pytest -q"
+        }
+      ]
+    },
+    "full": {
+      "commands": [
+        {
+          "name": "unit",
+          "command": "python3 -m pytest -q"
+        }
+      ]
+    }
+  },
+  "surface_reviewers": {
+    "ui": null
+  },
+  "companions": {
+    "enabled": true
+  },
+  "context_files": [
+    "AGENTS.md"
+  ]
+}
