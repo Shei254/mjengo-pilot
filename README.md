@@ -8,6 +8,7 @@ from textkit.reading import minutes
 from textkit.slugs import slug
 
 slug("Hello, World!")   # "hello-world"
+slug("A Day at the Museum", max_length=10)   # "a-day-at"
 minutes("Hello, World!")   # 1
 ```
 
