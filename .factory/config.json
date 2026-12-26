@@ -37,8 +37,7 @@
   ],
   "workers": {
     "sources": [
-      "claude",
-      "opencode"
+      "claude"
     ]
   },
   "protected_paths": [
