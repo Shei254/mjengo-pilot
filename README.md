@@ -6,6 +6,7 @@ issues here are built by the factory. Python 3.10 or newer.
 ```python
 from textkit.counting import most_used
 from textkit.excerpts import excerpt
+from textkit.posts import fits, post_length
 from textkit.reading import minutes
 from textkit.settings import load
 from textkit.slugs import slug
@@ -20,6 +21,8 @@ fill("Hello $name", {"name": "Ada"})   # "Hello Ada"
 words("Hello, World!")   # ["hello", "world"]
 most_used("b a a")   # ["a", "b"]
 excerpt("Hello, big World!", max_words=2)   # "Hello, big…"
+post_length("Read https://example.com/a/long/page 👋")   # 31
+fits("日" * 141)   # False
 ```
 
 ## Develop it
