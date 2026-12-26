@@ -7,3 +7,5 @@
 - textkit.words.words: the words of a text, without the punctuation around them
 - textkit.counting.most_used: the words a text uses most
 - textkit.excerpts.excerpt: how a text starts
+- textkit.posts.post_length: the length of a post as X counts it
+- textkit.posts.fits: whether a text fits in one post
