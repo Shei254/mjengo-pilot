@@ -11,7 +11,7 @@ from textkit.reading import minutes
 from textkit.settings import load
 from textkit.slugs import slug
 from textkit.templates import fill
-from textkit.words import words
+from textkit.words import longest, words
 
 slug("Hello, World!")   # "hello-world"
 slug("A Day at the Museum", max_length=10)   # "a-day-at"
@@ -19,6 +19,7 @@ minutes("Hello, World!")   # 1
 load("settings.yaml")   # {"name": "textkit"} for a file holding "name: textkit"
 fill("Hello $name", {"name": "Ada"})   # "Hello Ada"
 words("Hello, World!")   # ["hello", "world"]
+longest("a quick fox")   # "quick"
 most_used("b a a")   # ["a", "b"]
 excerpt("Hello, big World!", max_words=2)   # "Hello, big…"
 post_length("Read https://example.com/a/long/page 👋")   # 31

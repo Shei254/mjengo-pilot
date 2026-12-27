@@ -17,3 +17,8 @@ def words(text: str) -> list[str]:
         if word:
             result.append(word)
     return result
+
+
+def longest(text: str) -> str:
+    """The longest word of the text, the first of them on a tie, or "" when it has no words."""
+    return max(words(text), key=len, default="")
