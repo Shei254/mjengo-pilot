@@ -1,6 +1,6 @@
 import pytest
 
-from textkit.words import words
+from textkit.words import longest, words
 
 
 @pytest.mark.parametrize("text, expected", [
@@ -14,3 +14,17 @@ from textkit.words import words
 ])
 def test_words(text, expected):
     assert words(text) == expected
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("a quick fox", "quick"),
+    ("one two six", "one"),
+    ("Hello!", "hello"),
+    ("a!!!!! fox", "fox"),
+    ("don't stop", "don't"),
+    ("", ""),
+    (" \t\n ", ""),
+    ("... - !", ""),
+])
+def test_longest(text, expected):
+    assert longest(text) == expected
