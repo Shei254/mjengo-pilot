@@ -9,6 +9,7 @@ from textkit.reading import minutes
     ("word " * 201, 2),
     ("word " * 400, 2),
     ("word " * 401, 3),
+    ("word " * 5000, 25),
     ("", 0),
     (" \t\n ", 0),
     (" \t\n" + " \t\n".join(["word"] * 200) + " \t\n", 1),
