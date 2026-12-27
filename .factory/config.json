@@ -1,6 +1,11 @@
 {
   "merge": {
-    "auto": false
+    "auto": true,
+    "held_paths": [
+      ".github/workflows/",
+      "requirements.txt",
+      "textkit/settings.py"
+    ]
   },
   "code_host": {
     "type": "github"
