@@ -22,3 +22,5 @@ jobs:
       - run: python -m pytest -q
       - run: sleep 300
         if: github.event_name == 'pull_request'
+      - run: exit 1  # on purpose: the pilot needs a red main
+        if: github.event_name == 'push'
