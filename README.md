@@ -17,6 +17,7 @@ slug("Hello, World!")   # "hello-world"
 slug("A Day at the Museum", max_length=10)   # "a-day-at"
 minutes("Hello, World!")   # 1
 load("settings.yaml")   # {"name": "textkit"} for a file holding "name: textkit"
+load("settings.yaml", {"name": "x", "size": 3})   # {"name": "textkit", "size": 3} for the same file
 fill("Hello $name", {"name": "Ada"})   # "Hello Ada"
 words("Hello, World!")   # ["hello", "world"]
 longest("a quick fox")   # "quick"
